@@ -1,4 +1,4 @@
-# Qbit
+# Qmod
 
 Custom Create-centered modpack for Minecraft **1.21.1 / NeoForge**, built with [packwiz](https://packwiz.infra.link/).
 Plan and decisions: Claude Doc "Custom Modpack — Plan".
