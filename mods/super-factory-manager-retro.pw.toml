@@ -1,0 +1,13 @@
+name = "Super Factory Manager Retro"
+filename = "retrofactorymanager-1.21.1-1.0.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/cYQ7WdVe/versions/FvjSiKiE/retrofactorymanager-1.21.1-1.0.6.jar"
+hash-format = "sha512"
+hash = "cf0f4644338927c1c0e95592997a46953f12037b890cbb8bbbe95875276a1d0d43a4664ca3d3eec7e2d2e1643a14e7d6bb1bfc31b6761501aac2d2a6c8270fd4"
+
+[update]
+[update.modrinth]
+mod-id = "cYQ7WdVe"
+version = "FvjSiKiE"

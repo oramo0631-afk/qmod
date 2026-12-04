@@ -1,0 +1,13 @@
+name = "Sable Cars"
+filename = "sablecars-1.5.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1b7a9b2653da3e069c0261f07eb293001c9875fc"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8417250
+project-id = 1547642

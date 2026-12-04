@@ -1,0 +1,13 @@
+name = "Create: RoadWorks"
+filename = "roadbuilder-1.0.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "de66423012efe5047e60c24b2ef769ec6e9af165"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9815480
+project-id = 1600723
