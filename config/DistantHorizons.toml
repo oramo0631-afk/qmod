@@ -1,0 +1,4 @@
+# Qmod default (preserved after first install; edit freely).
+# Generic rendering crashes the DH renderer on macOS (NPE in GlGenericObjectRenderer), so it is off.
+[client.advanced.graphics.genericRendering]
+	enableGenericRendering = false

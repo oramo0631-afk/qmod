@@ -1,6 +1,11 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/DistantHorizons.toml"
+hash = "b16c34d0640c02794e882c53e1863978fa2df9aeaf24fb06039b93213a485c84"
+preserve = true
+
+[[files]]
 file = "config/mca.json"
 hash = "504704302927eb736a5d5ce38fd16b3c31c2dc17a080274fd94cf555bb8be901"
 
