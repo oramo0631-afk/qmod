@@ -18,3 +18,4 @@ v0.1.0 — mod list only; first boot test pending on Oscar's Mac (Prism Launcher
 
 ## Changelog
 - **0.1.1** (2026-12-09): first Mac test crashed at mod loading. Sodium pinned to 0.8.13 (0.8.14+ refuses Veil < 4.3.3, and Sable 2.0.6 bundles Veil 4.3.2; Sodium 0.8.15 needs Veil ≥ 4.5.3). TaCZ updated to 1.2.0-hotfix2 (bundles simplebedrockmodel 2.6.4). Removed duplicate CurseForge "[UNOFFICIAL] TaCZ NeoForge Port" 1.1.8 (the Modrinth TaCZ is the one that loads). Revisit Sodium when Sable ships a newer Veil.
+- **0.1.2** (2026-12-09): first Mac test reached the menu. Added KubeJS Create (Northstar's KubeJS recipes need it). Distant Horizons 3.4.0 → 3.4.1. Create's pack entry now downloads from Modrinth (same 6.0.10 file). Known, not fixable in the pack: Northstar missing sound/some GeckoLib models, Sable Cars missing `car_frame_slab` models, Infinity's Create portal compat "outdated", DH warns Chunky pre-gen can leave LOD holes.
