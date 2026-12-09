@@ -15,7 +15,7 @@ metafile = true
 
 [[files]]
 file = "mods/ae2.pw.toml"
-hash = "e5a4c0315e40bab4b2ba410dd5d2dd8b7662eaea525c1b2e6bebfa35fe3e71c7"
+hash = "7abc661c92e7ba68d7f4f5ae467a73380da242946b3671342f87afcff2770abd"
 metafile = true
 
 [[files]]
