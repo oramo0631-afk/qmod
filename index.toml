@@ -14,6 +14,10 @@ file = "config/spark/config.json"
 hash = "78c6e628bdf40ee6bec5868a672a6fba05e166028555780cc02b435bc46a8ae8"
 
 [[files]]
+file = "kubejs/server_scripts/qmod_gates.js"
+hash = "a6381978131e39a9b90c710502b68f14fa0446ad228e49a664d9794eca1de218"
+
+[[files]]
 file = "mods/advancedperipherals.pw.toml"
 hash = "73576662287c48ef64866be14445a6e8b52829a1da6e65800d0917f813206220"
 metafile = true
