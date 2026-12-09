@@ -15,7 +15,7 @@ hash = "78c6e628bdf40ee6bec5868a672a6fba05e166028555780cc02b435bc46a8ae8"
 
 [[files]]
 file = "kubejs/server_scripts/qmod_gates.js"
-hash = "a6381978131e39a9b90c710502b68f14fa0446ad228e49a664d9794eca1de218"
+hash = "b19f66d997532643267746c42fbf683698c43d54458109de56e8bad460b70a72"
 
 [[files]]
 file = "mods/advancedperipherals.pw.toml"
@@ -110,6 +110,11 @@ metafile = true
 [[files]]
 file = "mods/chunky.pw.toml"
 hash = "1d5cc2b6dcfd1fc3adba4566b1c29b57ff1175316678c1f22e63cbc3e28a5ba0"
+metafile = true
+
+[[files]]
+file = "mods/citadel.pw.toml"
+hash = "3ed4424f0c3fb9c2f5ff6ca9a5835b60da4f213d122e48615e26e18d8bbf66bf"
 metafile = true
 
 [[files]]
@@ -304,7 +309,7 @@ metafile = true
 
 [[files]]
 file = "mods/geckolib.pw.toml"
-hash = "196cf656ac9680b747d4059ac3d5124800088a6e2bcbc2c5118b22d41e7d21fd"
+hash = "496f96a4d4ed8abaf356094ca3622022c1666453c32248262d7ef79973b10329"
 metafile = true
 
 [[files]]
@@ -350,6 +355,11 @@ metafile = true
 [[files]]
 file = "mods/jade.pw.toml"
 hash = "4de3e4a1a49e332c1ad313283e0403c4273b628d634c17a9ff0c9da3d6b67f9a"
+metafile = true
+
+[[files]]
+file = "mods/jurassic-reborn.pw.toml"
+hash = "5e1597cd1beddb3ccc59a09970e3d631be923c4ff978138bd03b1941e6339b78"
 metafile = true
 
 [[files]]

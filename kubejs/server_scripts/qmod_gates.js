@@ -1,6 +1,7 @@
 // Qmod progression gates (light): only each mod's entry items need parts from the previous step.
 // Chain: Create brass -> Immersive Engineering -> Mekanism -> AE2 -> Northstar rockets.
 // Side gates: SFM + Advanced Peripherals after brass; Big Cannons + Aeronautics aircraft after Mekanism.
+// Jurassic Reborn's DNA lab after Mekanism.
 // Not gated on purpose: ComputerCraft itself, TaCZ guns, Sable Cars, Ars Nouveau (parallel path).
 
 ServerEvents.recipes(event => {
@@ -40,4 +41,8 @@ ServerEvents.recipes(event => {
     event.replaceInput({ id: id }, 'create:brass_casing', 'mekanism:steel_casing')
   }
   event.replaceInput({ id: 'aeronautics:adjustable_burner' }, 'create:andesite_alloy', 'mekanism:alloy_infused')
+  // Jurassic Reborn: every lab machine, keyboard and screen is built from Reborn's own circuits,
+  // so its basic circuit needs a Mekanism circuit (the DNA lab comes after Mekanism).
+  // Fossils stay free to find; Reborn has no wild dinosaur spawns without its separate addon.
+  event.replaceInput({ id: 'jurassicreborn:basic_circuit' }, 'minecraft:redstone', 'mekanism:basic_control_circuit')
 })
