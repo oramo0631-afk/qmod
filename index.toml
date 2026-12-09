@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/mca.json"
+hash = "504704302927eb736a5d5ce38fd16b3c31c2dc17a080274fd94cf555bb8be901"
+
+[[files]]
 file = "config/spark/config.json"
 hash = "78c6e628bdf40ee6bec5868a672a6fba05e166028555780cc02b435bc46a8ae8"
 
@@ -37,11 +41,6 @@ metafile = true
 [[files]]
 file = "mods/appleskin.pw.toml"
 hash = "716d930feff599bf9ce732e05979fbae8025dc8a3c13ccf4f1cb207a70883bc6"
-metafile = true
-
-[[files]]
-file = "mods/applied-energistics-2.pw.toml"
-hash = "7ef227b056ff62f602db935025c9bf106b22bf1d4b77568d956b71c810c24c23"
 metafile = true
 
 [[files]]
