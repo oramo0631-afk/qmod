@@ -15,7 +15,7 @@ hash = "78c6e628bdf40ee6bec5868a672a6fba05e166028555780cc02b435bc46a8ae8"
 
 [[files]]
 file = "kubejs/server_scripts/qmod_gates.js"
-hash = "b19f66d997532643267746c42fbf683698c43d54458109de56e8bad460b70a72"
+hash = "1984dd01db765c6a3c507a527eb986aaf08d61068d3a10064ed777a72522f151"
 
 [[files]]
 file = "mods/advancedperipherals.pw.toml"
