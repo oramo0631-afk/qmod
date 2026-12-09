@@ -9,7 +9,7 @@ NF=$(grep -E '^neoforge' "$REPO/pack.toml" | cut -d'"' -f2)
 [ -f packwiz-installer-bootstrap.jar ] || curl -sL -o packwiz-installer-bootstrap.jar https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest/download/packwiz-installer-bootstrap.jar
 java -jar packwiz-installer-bootstrap.jar --bootstrap-no-update -g -s server "file://$REPO/pack.toml"
 # Known server-incompatible mods (crash a dedicated server): set aside for the check
-mkdir -p disabled; for m in sablecars; do mv mods/*$m* disabled/ 2>/dev/null || true; done
+bash "$REPO/tools/sablecars-serverfix/apply.sh" "$W"
 cp "$REPO/tools/harness/zz_qmod_dump.js" kubejs/server_scripts/
 echo eula=true > eula.txt; printf 'online-mode=false\nview-distance=3\nsimulation-distance=3\nlevel-name=harness\nmax-tick-time=-1\n' > server.properties
 echo "-Xms4G -Xmx4G" > user_jvm_args.txt; rm -rf harness kubejs/exports

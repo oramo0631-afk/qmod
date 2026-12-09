@@ -11,5 +11,4 @@ Report (`last-report.md`):
 - Limits: recipes that live in mod code (Reborn's DNA pipeline, AE2 meteorites, villager trades, portals) aren't
   modelled; recipe types without a machine mapping are assumed free (listed in the report). Final check stays in game.
 
-Needs Java 21, ~6 GB RAM. Known: Sable Cars crashes a dedicated server (NoSuchMethodError in FuelSyncPayload),
-so `run.sh` sets it aside for the check.
+Needs Java 21, ~6 GB RAM. Sable Cars is patched for the server with `tools/sablecars-serverfix` before the boot.
