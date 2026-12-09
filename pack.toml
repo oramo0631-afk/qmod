@@ -1,12 +1,12 @@
 name = "Qmod"
 author = "Oscar Ramos"
-version = "0.1.2"
+version = "0.1.3"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "57b054930d5fd987337529dcff6ac6b24a6fca71aa9c2f5fe82275ef8d922a6b"
+hash = "52ab757f1b6a779e390368076cf265eff1ad6bca1e9a3e51a8f3a866e79a4002"
 
 [versions]
 minecraft = "1.21.1"
