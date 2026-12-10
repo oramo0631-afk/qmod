@@ -21,10 +21,15 @@ def nums(v):
 
 
 def cmp(a, b):
-    a, b = nums(a), nums(b)
-    n = max(len(a), len(b))
-    a += [0] * (n - len(a)); b += [0] * (n - len(b))
-    return (a > b) - (a < b)
+    """Numeric compare, segment by segment on '-' ('1.21-2.4.11' < '1.21.1-2.6.27', like Maven)."""
+    sa = [[int(x) for x in re.findall(r'\d+', p)] for p in str(a).split('+')[0].split('-')]
+    sb = [[int(x) for x in re.findall(r'\d+', p)] for p in str(b).split('+')[0].split('-')]
+    for x, y in zip(sa, sb):
+        n = max(len(x), len(y))
+        x = x + [0] * (n - len(x)); y = y + [0] * (n - len(y))
+        if x != y:
+            return (x > y) - (x < y)
+    return 0
 
 
 def in_range(ver, rng):
@@ -100,6 +105,8 @@ def main():
                 print(f'MISSING  {owner} needs {mid} {rng}{legacy}  [{src}]'); bad += 1
             elif mid not in BUILTIN and not in_range(have, rng):
                 print(f'VERSION  {owner} needs {mid} {rng}, pack has {have}  [{src}]'); bad += 1
+        elif typ == 'optional' and have is not None and mid not in BUILTIN and not in_range(have, rng):
+            print(f'VERSION  {owner} (optional) needs {mid} {rng} when present, pack has {have}  [{src}]'); bad += 1
         elif typ == 'incompatible' and have is not None and in_range(have, rng):
             print(f'CONFLICT {owner} is incompatible with {mid} {rng} (present {have})  [{src}]'); bad += 1
     print(f'{side}: {len(mods)} mod ids, {len(deps)} dependency entries, {bad} problem(s)')

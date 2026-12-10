@@ -388,8 +388,18 @@ hash = "f262b49b1038ef9f67704e0629da6aafa84cf4f760273589f5d73530ca5d74b5"
 metafile = true
 
 [[files]]
+file = "mods/lcftb-hook.pw.toml"
+hash = "6a57295703fd5f52ee90bbaed5b63be8695ffa25f3edda28917e1e89312f18b5"
+metafile = true
+
+[[files]]
 file = "mods/libipn.pw.toml"
 hash = "0d2a00252d64ed7d2d9b19994f7accb780304be61f3903d36e810714b414c6cb"
+metafile = true
+
+[[files]]
+file = "mods/lightmans-currency.pw.toml"
+hash = "fd7402b385c133630eea8f1ab08dd64983e996f10df850791144cbfb2093e37d"
 metafile = true
 
 [[files]]
@@ -535,6 +545,11 @@ metafile = true
 [[files]]
 file = "mods/serene-seasons.pw.toml"
 hash = "bcaac076ac981463ee57b7469430e5fb7ff99f8e2387681e7ac737ca5d22596b"
+metafile = true
+
+[[files]]
+file = "mods/shoppers-lightmans-currency-addon.pw.toml"
+hash = "1d4e9a083dc47f6eecfe1f276b74f1dfe7ebffaa17b51cd89164683d7d38ce5d"
 metafile = true
 
 [[files]]

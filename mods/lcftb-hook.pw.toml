@@ -1,0 +1,13 @@
+name = "Economy: Currency & Chunks (FTB Chunks/OPAC & LC/Numismatics)"
+filename = "lc_ftb_hook-4.5.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ymLKwaGY/versions/gBaLWn8K/lc_ftb_hook-4.5.4.jar"
+hash-format = "sha512"
+hash = "f417ba8ea8f13bb805c1881d3ad8ed34007f87d09c1ad7f9514621021699da8881f0fcb4fe3ac593951d40ed631e7f1418b346b63851efb2259a078a9858e147"
+
+[update]
+[update.modrinth]
+mod-id = "ymLKwaGY"
+version = "gBaLWn8K"
