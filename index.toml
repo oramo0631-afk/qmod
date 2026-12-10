@@ -6,6 +6,18 @@ hash = "b16c34d0640c02794e882c53e1863978fa2df9aeaf24fb06039b93213a485c84"
 preserve = true
 
 [[files]]
+file = "config/ftbchunks-world.snbt"
+hash = "8a37791795dfadb2814c75925cd3b81a91f8eb988e8d84c2250fdca056806f72"
+
+[[files]]
+file = "config/lc_ftb_hook-protection-prices.toml"
+hash = "c00dd255507efd1b66a328bc81debf3a813aaf26c0af3e2ad5dc8d07b1c101c8"
+
+[[files]]
+file = "config/lc_ftb_hook-server.toml"
+hash = "8f1eda9c4a0b88ffb132318b6d021556c747392436784ec0b7aa67f01ea9c966"
+
+[[files]]
 file = "config/mca.json"
 hash = "504704302927eb736a5d5ce38fd16b3c31c2dc17a080274fd94cf555bb8be901"
 

@@ -1,6 +1,6 @@
 # Qmod reachability report
 
-Recipes parsed: 20471 · seeds (gatherable): 1237 · reachable items/fluids: 10563 · items in game: 23605 · unreachable items: 13123
+Recipes parsed: 20951 · seeds (gatherable): 1239 · reachable items/fluids: 10952 · items in game: 24042 · unreachable items: 13171
 
 ## Milestones
 
@@ -77,14 +77,14 @@ Recipes parsed: 20471 · seeds (gatherable): 1237 · reachable items/fluids: 105
 - storagedrawers: 39
 - tacz_c: 29
 - friendsandfoes: 27
+- lightmanscurrency: 27
 - mekanismtools: 23
 - create_dragons_plus: 21
 - farmersdelight: 21
+- sablecars: 21
 - aeronautics: 20
 - create_connected: 18
 - mca: 18
-- simulated: 18
-- createaddition: 11
 
 ## Recipe types with no machine mapping (assumed free; top 40)
 
@@ -105,6 +105,7 @@ Recipes parsed: 20471 · seeds (gatherable): 1237 · reachable items/fluids: 105
 - ars_nouveau:crush: 26
 - computercraft:impostor_shaped: 24
 - mekanism:chemical_conversion: 24
+- lightmanscurrency:crafting_wallet_upgrade: 22
 - ars_nouveau:dye: 22
 - immersiveengineering:hammer_crushing: 20
 - immersiveengineering:shaped_fluid: 18
@@ -124,10 +125,9 @@ Recipes parsed: 20471 · seeds (gatherable): 1237 · reachable items/fluids: 105
 - ae2:transform: 8
 - sophisticatedstorage:storage_tier_upgrade_shapeless: 8
 - create_dragons_plus:ending: 7
+- lightmanscurrency:coin_mint: 6
 - create_enchantment_industry:grinding: 6
 - sophisticatedstorage:shulker_box_from_chest: 6
-- sophisticatedstorage:generic_wood_storage: 6
-- infinity:collision_iridescence: 5
 
 ## Unknown tags ignored (top 20)
 

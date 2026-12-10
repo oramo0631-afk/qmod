@@ -5,7 +5,11 @@
 set -euo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"; S="$1"; W="$(mktemp -d)"
 JAR=$(ls "$S"/mods/sablecars-*.jar | grep -v serverfix | head -1)
-for a in asm asm-tree; do curl -sL -o "$W/$a.jar" "https://repo1.maven.org/maven2/org/ow2/asm/$a/9.7.1/$a-9.7.1.jar"; done
+# ASM: download (retry + zip check), else fall back to the copy NeoForge installed into the server's libraries/
+for a in asm asm-tree; do
+  ok=; for i in 1 2 3; do curl -sL -o "$W/$a.jar" "https://repo1.maven.org/maven2/org/ow2/asm/$a/9.7.1/$a-9.7.1.jar" && unzip -tq "$W/$a.jar" >/dev/null 2>&1 && { ok=1; break; }; sleep 2; done
+  if [ -z "$ok" ]; then f=$(ls -1 "$S"/libraries/org/ow2/asm/$a/*/$a-*.jar 2>/dev/null | sort -V | tail -1); [ -n "$f" ] && cp "$f" "$W/$a.jar" || { echo "no usable $a.jar"; exit 1; }; fi
+done
 CP="$W/asm.jar:$W/asm-tree.jar"; mkdir -p "$W/bin" "$W/x"
 javac -cp "$CP" -d "$W/bin" "$HERE/Fix.java"
 (cd "$W/x" && unzip -q "$JAR")
