@@ -12,3 +12,15 @@ Report (`last-report.md`):
   modelled; recipe types without a machine mapping are assumed free (listed in the report). Final check stays in game.
 
 Needs Java 21, ~6 GB RAM. Sable Cars is patched for the server with `tools/sablecars-serverfix` before the boot.
+
+## Dependency check (client + server)
+
+The recipe harness only boots a server, so client-only dependency problems slip past it. `deps.py` reads every jar's `neoforge.mods.toml` (including jar-in-jar) and checks required/incompatible dependencies the way NeoForge does (no `type` = required; old `mandatory` is ignored).
+
+```
+java -jar packwiz-installer-bootstrap.jar --bootstrap-no-update -g -s client file://$REPO/pack.toml   # in an empty dir
+python3 -I tools/harness/deps.py <that dir>/mods client
+python3 -I tools/harness/deps.py <server dir>/mods server
+```
+
+Run it after every mod add/update. 0.3.2: 0 problems on both sides.
